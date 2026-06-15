@@ -1,0 +1,19 @@
+## Build
+bin/
+obj/
+
+## Banco de dados local
+*.db
+*.db-shm
+*.db-wal
+
+## Credenciais — nunca commitar
+appsettings.json
+appsettings.Development.json
+
+## Visual Studio
+.vs/
+*.user
+
+## Emails gerados em dev
+/tmp/tcho-emails/

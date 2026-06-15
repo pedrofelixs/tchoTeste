@@ -1,0 +1,191 @@
+.esqueci-senha-container {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  margin: 0;
+  padding-top: 70px;
+  background-color: var(--bg-light);
+}
+
+.esqueci-senha-image-side {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+
+.esqueci-senha-image-side img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.esqueci-senha-form-side {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  background-color: var(--bg-light);
+}
+
+.esqueci-senha-logo-wrapper {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.esqueci-senha-logo {
+  height: 120px;
+}
+
+.esqueci-senha-form {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  animation: fadeIn 0.4s ease-out;
+}
+
+.esqueci-senha-header {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.esqueci-senha-header h2 {
+  font-size: 24px;
+  color: #121212;
+  margin-bottom: 10px;
+}
+
+.esqueci-senha-header p {
+  color: #555;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.esqueci-senha-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.esqueci-senha-input-group label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+.esqueci-senha-input-group input {
+  padding: 12px 15px;
+  border: none;
+  background-color: #e9ecef;
+  border-radius: 20px;
+  font-size: 16px;
+  font-family: inherit;
+  outline: none;
+  transition: box-shadow var(--transition-fast);
+}
+
+.esqueci-senha-input-group input:focus {
+  box-shadow: 0 0 0 2px var(--primary);
+}
+
+.btn-recuperar {
+  background-color: #1e3a8a;
+  color: white;
+  border: none;
+  padding: 12px 0;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 10px;
+  transition: opacity 0.2s, transform 0.2s;
+  font-family: inherit;
+  text-align: center;
+}
+
+.btn-recuperar:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.esqueci-senha-links {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.esqueci-senha-links a,
+.esqueci-senha-links .link-button {
+  color: var(--primary);
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.esqueci-senha-links .link-button:disabled {
+  color: #9ca3af;
+  cursor: not-allowed;
+}
+
+.esqueci-senha-links a:hover,
+.esqueci-senha-links .link-button:hover:not(:disabled) {
+  color: #1e3a8a;
+}
+
+.esqueci-senha-success {
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  animation: fadeIn 0.4s ease-out;
+}
+
+.success-icon {
+  width: 60px;
+  height: 60px;
+  color: #22c55e;
+  margin-bottom: 10px;
+}
+
+.esqueci-senha-success h2 {
+  font-size: 24px;
+  color: #121212;
+}
+
+.esqueci-senha-success p {
+  color: #555;
+  font-size: 15px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+  .esqueci-senha-image-side {
+    display: none;
+  }
+  .esqueci-senha-form-side {
+    padding-top: 20px;
+  }
+}

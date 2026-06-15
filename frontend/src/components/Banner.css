@@ -1,0 +1,12 @@
+.banner-section {
+  padding: 60px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.banner-image {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  object-fit: cover;
+}

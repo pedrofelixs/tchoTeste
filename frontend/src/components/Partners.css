@@ -1,0 +1,221 @@
+.partners-section {
+  background-color: var(--bg-light);
+  padding: 80px 0;
+}
+
+.partners-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 60px;
+}
+
+.partners-title {
+  font-size: 32px;
+  font-weight: 900;
+  flex: 1;
+  color: #111;
+}
+
+.partners-text {
+  flex: 1;
+  color: #555;
+  font-size: 14px;
+  line-height: 1.4;
+  text-align: right;
+  max-width: 300px;
+  margin-left: auto;
+}
+
+.carousel-container {
+  overflow: hidden;
+  width: 100%;
+  margin-bottom: 50px;
+  position: relative;
+  /* Fades edges to make scroll feel smooth */
+  -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+  mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+}
+
+.carousel-track {
+  display: flex;
+  gap: 30px;
+  width: max-content;
+  animation: scroll-carousel 20s linear infinite;
+}
+
+.carousel-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes scroll-carousel {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(calc(-50% - 15px)); }
+}
+
+.partner-card {
+  background: white;
+  padding: 30px 40px;
+  border: 1px solid #eee;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.04);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 320px;
+  height: 120px;
+  transition: transform 0.3s ease;
+}
+
+.partner-card:hover {
+  transform: translateY(-5px);
+}
+
+.votorantim-logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.v-icon {
+  position: relative;
+  width: 60px;
+  height: 60px;
+  display: flex;
+}
+
+.v-blue {
+  width: 25px;
+  height: 48px;
+  background-color: #004bb4;
+  border-radius: 4px;
+  transform: skewX(-10deg) rotate(20deg);
+  position: absolute;
+  left: 5px;
+  bottom: 5px;
+}
+
+.v-green {
+  width: 25px;
+  height: 60px;
+  background-color: #8cc63f;
+  border-radius: 4px;
+  transform: skewX(10deg) rotate(-20deg);
+  position: absolute;
+  right: 5px;
+  bottom: 0px;
+  z-index: 1;
+}
+
+.v-text-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.v-title-text {
+  font-family: Arial, sans-serif;
+  color: #004bb4;
+  font-size: 32px;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -1px;
+}
+
+.v-subtitle-text {
+  font-family: Arial, sans-serif;
+  color: #004bb4;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* ── Ita-You Logo (Itaú abstract) ── */
+.itau-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.i-box {
+  background-color: #ff7a00;
+  color: white;
+  font-family: 'Arial Black', sans-serif;
+  font-weight: 900;
+  font-size: 28px;
+  padding: 15px 30px;
+  border-radius: 12px;
+  box-shadow: 3px 3px 0px #002d73;
+}
+
+/* ── Veg Logo (Weg abstract) ── */
+.weg-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #00579D;
+  padding: 10px 40px;
+  border-radius: 8px;
+}
+.w-text {
+  color: white;
+  font-family: Arial, sans-serif;
+  font-weight: 900;
+  font-size: 40px;
+  letter-spacing: 2px;
+}
+
+/* ── Bourbon Logo abstract ── */
+.bourbon-logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.b-icon {
+  font-family: 'Times New Roman', serif;
+  font-size: 54px;
+  font-weight: bold;
+  color: #b78a3d;
+  font-style: italic;
+}
+.b-text {
+  font-family: Arial, sans-serif;
+  font-size: 22px;
+  font-weight: 400;
+  color: #333;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+}
+
+.partners-action {
+  display: flex;
+  justify-content: center;
+}
+
+.btn-primary {
+  background-color: #0d6efd;
+  color: white;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-weight: 600;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(13, 110, 253, 0.3);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(13, 110, 253, 0.4);
+}
+
+@media (max-width: 768px) {
+  .partners-header {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+  .partners-text {
+    text-align: center;
+    margin: 0 auto;
+  }
+}
